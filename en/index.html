@@ -45,14 +45,14 @@
 
 <h2>5. Ads and the ads SDK</h2>
 <p>If you have not bought Moonpill+, a Google AdMob (Google Mobile Ads SDK) banner appears at the bottom of screens other than Today. To show ads and prevent invalid clicks, Google may directly collect device information, approximate location (estimated from your IP address), ad interactions, and diagnostics. The developer does not receive this information.</p>
-<p>Moonpill <b>does not request personalized ads</b> and does not ask for App Tracking Transparency permission (IDFA). Pill, period, and health records are never passed to the ads SDK. Where the law requires consent, such as the United Kingdom, the app shows Google's ad consent form first, and you can change your choice any time in Settings &gt; Privacy · Lock &gt; Ad consent settings.</p>
+<p>When you first open the app, iOS asks through App Tracking Transparency whether to allow tracking. <b>Only if you allow it</b>, the advertising identifier (IDFA) is used to show ads that match your interests; otherwise only non-personalized ads are shown. You can change this any time in iPhone Settings &gt; Privacy &amp; Security &gt; Tracking. Pill, period, and health records are never passed to the ads SDK. Where the law requires consent, such as the United Kingdom, the app shows Google's ad consent form first, and you can change your choice any time in Settings &gt; Privacy · Lock &gt; Ad consent settings.</p>
 
 <h2>6. International transfer of information</h2>
 <table>
 <tr><th>Recipient</th><td>Google LLC</td></tr>
 <tr><th>Country</th><td>United States</td></tr>
 <tr><th>When and how</th><td>Sent over the internet when the app loads an ad</td></tr>
-<tr><th>Items</th><td>Device information, approximate location (IP address), ad interactions, diagnostics (no advertising identifier)</td></tr>
+<tr><th>Items</th><td>Device information, approximate location (IP address), ad interactions, diagnostics (advertising identifier only if you allow tracking)</td></tr>
 <tr><th>Purpose</th><td>Serving ads, measuring ad performance, preventing invalid clicks</td></tr>
 <tr><th>Retention</th><td>As set out in Google's Privacy Policy</td></tr>
 <tr><th>How to opt out</th><td>Buying Moonpill+ stops ads and the ads SDK's collection. Where consent is required, you can decline ad consent. All app features keep working either way.</td></tr>
